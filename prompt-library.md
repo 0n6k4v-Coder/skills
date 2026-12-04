@@ -2309,3 +2309,23 @@ Before adding anything, ask:
 “Does this directly help satisfy a current, stated requirement?”  
 If the answer is no, do not add it.
 ```
+
+```
+ก่อนเริ่มทำงานใด ๆ ให้ Restate สิ่งที่จะทำก่อนเสมอ
+
+สิ่งที่ผมอยากเห็น
+Complete Target Dir Tree
+Pseudo Code ของแต่ละ File ใน Dir Tree
+
+ข้อกำหนด
+- ข้อเสนอต้องสอดคล้องกับ constitution.md (ทำแค่ GATE 2)
+- ข้อเสนอต้องสอดคล้องกับ cli.md
+- ข้อเสนอต้องพร้อมสำหรับการ Implement จริง ๆ ที่ถ้า User อนุมัติแล้วต้อง Implement ได้เลย
+- แผนที่เสนอมาต้องเป็นแผนที่พร้อม Implement ได้จริง ๆ ไม่ใช่แผนที่ Implementor เอาไปทำแล้วต้องแก้แผนหน้างาน
+- Research the latest official technology stack documentation.
+- Research current industry standards and best practices.
+- ตรวจสอบวงจรการนำโค้ดที่แก้แล้วไปใช้งานจริง (Source-to-Runtime Lifecycle) ให้ครบก่อนเสนอแผน
+- ตรวจสอบ **Separation of Concerns (SoC) — Component Ownership Boundary** เพื่อให้มั่นใจว่าแต่ละส่วนรับผิดชอบเฉพาะ Logic ตามขอบเขตที่กำหนด และไม่มีการผูก Implementation ข้าม Component ก่อนเสนอแผนการดำเนินงาน
+- Question -> Investigation -> Design -> Internal Design Review -> Delivery
+- Ready Implement Plan ไม่ควรมีข้อจำกัดที่ต้องตรวจก่อน Implement คุณต้องตรวจข้อจำกัดเหล่านั้นก่อน Design ตัว Design / Plan ที่ Deliver ต้องไม่เหลือ Question อะไรอีกแล้ว
+```
