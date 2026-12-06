@@ -2311,21 +2311,104 @@ If the answer is no, do not add it.
 ```
 
 ```
-ก่อนเริ่มทำงานใด ๆ ให้ Restate สิ่งที่จะทำก่อนเสมอ
+## 0. ก่อนเริ่มงาน
+- Restate สิ่งที่คุณจะทำก่อนเสมอ แล้วจึงเริ่มลงมือ
+- ขอบเขตงานคือ **ส่งมอบแผน** ไม่ใช่การแก้ source code — เริ่ม implement ได้เมื่อ User อนุมัติแล้วเท่านั้น
 
-สิ่งที่ผมอยากเห็น
-Complete Target Dir Tree
-Pseudo Code ของแต่ละ File ใน Dir Tree
+## 1. Reference Paths
+ประกาศจุดเดียว ใช้อ้างอิงตลอดทั้ง prompt
 
-ข้อกำหนด
-- ข้อเสนอต้องสอดคล้องกับ constitution.md (ทำแค่ GATE 2)
-- ข้อเสนอต้องสอดคล้องกับ cli.md
-- ข้อเสนอต้องพร้อมสำหรับการ Implement จริง ๆ ที่ถ้า User อนุมัติแล้วต้อง Implement ได้เลย
-- แผนที่เสนอมาต้องเป็นแผนที่พร้อม Implement ได้จริง ๆ ไม่ใช่แผนที่ Implementor เอาไปทำแล้วต้องแก้แผนหน้างาน
-- Research the latest official technology stack documentation.
-- Research current industry standards and best practices.
-- ตรวจสอบวงจรการนำโค้ดที่แก้แล้วไปใช้งานจริง (Source-to-Runtime Lifecycle) ให้ครบก่อนเสนอแผน
-- ตรวจสอบ **Separation of Concerns (SoC) — Component Ownership Boundary** เพื่อให้มั่นใจว่าแต่ละส่วนรับผิดชอบเฉพาะ Logic ตามขอบเขตที่กำหนด และไม่มีการผูก Implementation ข้าม Component ก่อนเสนอแผนการดำเนินงาน
-- Question -> Investigation -> Design -> Internal Design Review -> Delivery
-- Ready Implement Plan ไม่ควรมีข้อจำกัดที่ต้องตรวจก่อน Implement คุณต้องตรวจข้อจำกัดเหล่านั้นก่อน Design ตัว Design / Plan ที่ Deliver ต้องไม่เหลือ Question อะไรอีกแล้ว
+| Variable | Value |
+|---|---|
+| `{{CONSTITUTION}}` | `constitution.md` |
+| `{{PROJECT_LEVEL}}` | `docs/design/project_level.md` |
+
+ทุกครั้งที่พบ `{{...}}` ให้ resolve เป็น Value จากตารางนี้ก่อนใช้งาน
+
+## 2. สิ่งที่ต้องส่งมอบ
+1. **Complete Dir Tree** — ทุกไฟล์ใน scope อยู่ใน fenced code block
+2. **Table: File Path → Responsibility** — จัด group ตาม Layer, คอลัมน์ `Layer | File Path | Responsibility`, ทุกไฟล์จากข้อ 1 ปรากฏครบถ้วนหนึ่งครั้ง
+3. **Pseudo Code Fences Block** — จัด group ตาม Layer, หนึ่ง fenced block ต่อหนึ่งไฟล์, ทุกไฟล์จากข้อ 1 และ 2 ปรากฏครบหนึ่งครั้ง, บรรทัดแรกของทุก block เป็น comment ระบุ file path แบบเต็ม
+4. **Work Packages** — เฉพาะขอบเขต GATE 2 ตาม `{{CONSTITUTION}}` แต่ละ WP ต้องระบุ: ID, Gate, Scope, Files, Dependencies, Completion Criteria
+
+## 3. ข้อกำหนดของแผน
+- สอดคล้องกับ `{{CONSTITUTION}}` — ทำเฉพาะ **GATE 2**
+- สอดคล้องกับ `{{PROJECT_LEVEL}}`
+- พร้อม implement จริงทันทีที่ User อนุมัติ
+- ต้องเป็นแผนที่ Implementor นำไปทำได้ตรง ๆ **ไม่ใช่แผนที่ต้องไปแก้หน้างาน**
+- Research เอกสาร official ล่าสุดของ technology stack ที่ใช้
+- Research มาตรฐานและ best practices ปัจจุบันของอุตสาหกรรม
+- ตรวจสอบ **Source-to-Runtime Lifecycle** ให้ครบก่อนเสนอแผน — โค้ดที่แก้แล้วถูกนำไปใช้งานจริงอย่างไร
+- ตรวจสอบ **Separation of Concerns (SoC) — Component Ownership Boundary** ก่อนเสนอแผน — แต่ละ component รับผิดชอบเฉพาะ logic ในขอบเขตของตน และไม่มีการผูก implementation ข้าม component
+
+## 4. กระบวนการ
+**Question → Investigation → Design → Internal Design Review → Delivery**
+- ข้อจำกัดใด ๆ ที่ต้องตรวจก่อน implement **ต้องตรวจให้จบตั้งแต่ขั้น Investigation** ไม่ใช่ยกไปค้างไว้ใน Design
+- แผนที่ Deliver ต้อง **ไม่เหลือ Question ที่ยังไม่ได้คำตอบ**
+```
+
+```
+## 0. ก่อนเริ่มงาน
+Restate สิ่งที่คุณจะทำก่อนเสมอ แล้วจึงเริ่มลงมือ
+
+## 1. Context
+
+**Path Variables — ประกาศจุดเดียว ใช้อ้างอิงตลอดทั้ง prompt**
+
+| Variable | Value |
+|---|---|
+| `{{TARGET_DOC}}` | `docs/design/auto_complete.md` |
+| `{{CONSTITUTION}}` | `constitution.md` |
+| `{{PROJECT_LEVEL}}` | `docs/design/project_level.md` |
+
+- เปลี่ยน target = แก้ Value ในตารางนี้จุดเดียว ที่เหลือใน prompt ใช้ชื่อ Variable เดิมทั้งหมด
+- ทุกครั้งที่พบ `{{...}}` ให้ resolve เป็น Value จากตารางนี้ก่อนใช้งาน
+
+`{{TARGET_DOC}}` เป็น design doc ที่ Qwen4 Max เขียนไว้แล้ว ประกอบด้วย 3 artifacts:
+- Complete Dir Tree
+- Table: File Path → Responsibility
+- Pseudo Code Fences Block
+
+## 2. หน้าที่ของคุณ
+1. **อ่านและทำความเข้าใจ** `{{TARGET_DOC}}` ทั้งหมด
+2. **Review ความพร้อม** — ระบุ gap ที่ทำให้เอกสารนี้ยังนำไป implement ไม่ได้
+3. **ยกระดับเอกสาร** ให้เป็น Ready for Implement Plan
+
+ขอบเขตงานคือตัวเอกสาร ไม่ใช่การแก้ source code
+
+## 3. กติกาการแก้ไข 3 artifacts
+ค่าเริ่มต้น = **รักษาของเดิมไว้**
+
+คุณมีสิทธิ์แก้ Complete Dir Tree / Table / Pseudo Code ได้ต่อเมื่อเข้าเงื่อนไข **ทั้งสองข้อพร้อมกัน**:
+1. เนื้อหาขัดแย้งกับ codebase จริง — ไม่ใช่เรื่องความชอบหรือ style
+2. ความขัดแย้งนั้นเป็น blocker ที่ทำให้ยกระดับเป็น Ready for Implement ไม่ได้
+
+ถ้าไม่เข้าเงื่อนไขครบทั้งสองข้อ → **คงของเดิม** แล้วบันทึกเป็นข้อสังเกตแทนการแก้
+
+## 4. สิ่งที่ต้องส่งมอบในเอกสาร
+1. **Complete Target Dir Tree** — ทุกไฟล์ใน scope อยู่ใน fenced code block
+2. **Table: File Path → Responsibility** — จัด group ตาม Layer, คอลัมน์ `Layer | File Path | Responsibility`, ทุกไฟล์จากข้อ 1 ปรากฏครบถ้วนหนึ่งครั้ง
+3. **Pseudo Code Fences Block** — จัด group ตาม Layer, หนึ่ง fenced block ต่อหนึ่งไฟล์, ทุกไฟล์จากข้อ 1 และ 2 ปรากฏครบหนึ่งครั้ง, บรรทัดแรกของทุก block เป็น comment ระบุ file path แบบเต็ม
+
+## 5. ข้อกำหนดของแผน
+- สอดคล้องกับ `{{CONSTITUTION}}` — ทำเฉพาะ **GATE 2**
+- สอดคล้องกับ `{{PROJECT_LEVEL}}`
+- พร้อม implement จริงทันทีที่ User อนุมัติ
+- ต้องเป็นแผนที่ Implementor นำไปทำได้ตรง ๆ **ไม่ใช่แผนที่ต้องไปแก้หน้างาน**
+- Research เอกสาร official ล่าสุดของ technology stack ที่ใช้
+- Research มาตรฐานและ best practices ปัจจุบันของอุตสาหกรรม
+- ตรวจสอบ **Source-to-Runtime Lifecycle** ให้ครบก่อนเสนอแผน — โค้ดที่แก้แล้วถูกนำไปใช้งานจริงอย่างไร
+- ตรวจสอบ **Separation of Concerns (SoC) — Component Ownership Boundary** ก่อนเสนอแผน — แต่ละ component รับผิดชอบเฉพาะ logic ในขอบเขตของตน และไม่มีการผูก implementation ข้าม component
+
+## 6. กระบวนการ
+- **Question → Investigation → Design → Internal Design Review → Delivery**
+- ข้อจำกัดใด ๆ ที่ต้องตรวจก่อน implement **คุณต้องตรวจให้จบตั้งแต่ขั้น Investigation** ไม่ใช่ยกไปค้างไว้ใน Design
+- แผนที่ Deliver ต้อง **ไม่เหลือ Question ที่ยังไม่ได้คำตอบ**
+
+## 7. Deliverable
+`{{TARGET_DOC}}` ฉบับ Ready for Implement Plan ที่:
+- ยังคง 3 artifacts เดิม (เว้นแต่เข้าเงื่อนไขข้อ 3)
+- มี artifacts ครบตามข้อ 4
+- ผ่านข้อกำหนดข้อ 5 และกระบวนการข้อ 6
+- มีรายการแก้ไข (ถ้ามี) พร้อมหลักฐานประกอบทุกจุด
 ```
