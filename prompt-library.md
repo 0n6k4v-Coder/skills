@@ -133,3 +133,11 @@ Stop ONLY when asking "Why?" no longer yields a logical/traceable answer, and yo
 **CRITICAL CONSTRAINT:**
 Any cause you identify—regardless of depth—is NEVER the final root cause if a logical "Why?" can still be asked about it. If further questioning is logically possible, your investigation is INCOMPLETE. Do not stop until the entire causal chain is exhaustively depleted.
 ```
+
+```
+Using GitHub for reading this skill directly: https://github.com/0n6k4v-Coder/skills/blob/master/0n6k4v/git-auto-commit-push/SKILL.md
+
+Then:
+- Propose me  the seperated commit message to multi related group.
+- commit only don't push it yet.
+```
