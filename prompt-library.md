@@ -142,6 +142,10 @@ Then:
 - commit only don't push it yet.
 ```
 
+```
+Using Python 3, perform comprehensive manual happy-path testing of all functionality from the previous work packages. Use only temporary inline scripts. Do not create or modify any test files in the repository.
+```
+
 
 ---
 
