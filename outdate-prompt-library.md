@@ -2296,3 +2296,20 @@ Before adding anything, ask:
 “Does this directly help satisfy a current, stated requirement?”  
 If the answer is no, do not add it.
 ```
+
+```
+**DEEP CAUSAL INVESTIGATION PROTOCOL**
+
+**Objective:** Trace any problem to its *absolute final* root cause by recursively interrogating the causal chain until zero doubt remains.
+
+**Recursive Execution:**
+1. Identify the immediate cause of the problem.
+2. Ask: *"Why does this specific cause exist or happen?"*
+3. Treat that answer as the new target, and repeat Step 2 indefinitely (5, 10, 15+ layers deep).
+
+**Absolute Stop Condition:**
+Stop ONLY when asking "Why?" no longer yields a logical/traceable answer, and you have reached an undeniable fundamental truth, axiom, or physical constraint with **ZERO remaining doubts**.
+
+**CRITICAL CONSTRAINT:**
+Any cause you identify—regardless of depth—is NEVER the final root cause if a logical "Why?" can still be asked about it. If further questioning is logically possible, your investigation is INCOMPLETE. Do not stop until the entire causal chain is exhaustively depleted.
+```
