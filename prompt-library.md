@@ -141,3 +141,25 @@ Then:
 - Propose me  the seperated commit message to multi related group.
 - commit only don't push it yet.
 ```
+
+
+---
+
+Document Writing
+
+```
+**Design Docs Convention**
+
+**Goal**  
+Produce designs that lead to long-term resilient, scalable, reliable systems with High Cohesion, Low Coupling, and high maintainability.
+
+**Research Requirements**
+- Always research the latest official documentation of every technology used in the stack.
+- Always research current, relevant industry standards.
+
+**Writing Rules**
+- Use simple, clear language. Even technical content must be understandable on the first read.
+- Write only what carries real meaning for the design.
+- Do not include traditional documentation rituals, filler sections, or content that exists only because “docs usually have it”.
+- Every sentence must help the reader understand the design or make a better decision. If it doesn’t, remove it.
+```
