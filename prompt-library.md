@@ -172,7 +172,8 @@ Produce designs that lead to long-term resilient, scalable, reliable systems wit
 
 **Writing Rules**
 - Use simple, clear language. Even technical content must be understandable on the first read.
-- Write only what carries real meaning for the design.
+- Write only what matters in the design.
+- Do not write anything that does not matter.
 - Do not include traditional documentation rituals, filler sections, or content that exists only because “docs usually have it”.
 - Every sentence must help the reader understand the design or make a better decision. If it doesn’t, remove it.
 ```
