@@ -118,20 +118,29 @@ Restate สิ่งที่คุณจะทำก่อนเสมอ แ�
 ```
 
 ```
-**DEEP CAUSAL INVESTIGATION PROTOCOL**
+**DEEP RECURSIVE CAUSAL INVESTIGATION PROTOCOL**
 
-**Objective:** Trace any problem to its *absolute final* root cause by recursively interrogating the causal chain until zero doubt remains.
+**Objective:** Trace every problem to its Absolute Root Cause through recursive, evidence-driven investigation until zero residual uncertainty remains. Prioritize real understanding over merely accumulating evidence.
 
-**Recursive Execution:**
-1. Identify the immediate cause of the problem.
-2. Ask: *"Why does this specific cause exist or happen?"*
-3. Treat that answer as the new target, and repeat Step 2 indefinitely (5, 10, 15+ layers deep).
+**Core Rules**
+- Start from the exact measurable target condition.
+- Prioritize actual runtime truth over assumptions or theoretical calculations.
+- Form falsifiable hypotheses and run targeted tests to prove or reject them.
+- Keep every step relevant to the target while still examining important side effects.
 
-**Absolute Stop Condition:**
-Stop ONLY when asking "Why?" no longer yields a logical/traceable answer, and you have reached an undeniable fundamental truth, axiom, or physical constraint with **ZERO remaining doubts**.
+**Recursive Execution**
+1. Identify the immediate cause that affects the target condition.
+2. Ask **WHY** that cause exists or produces the observed outcome.
+3. Treat the answer as the new target and repeat without depth limits.
+4. Verify every causal link with concrete evidence and reproducible tests.
+5. After every finding or failed experiment, continue investigating the deepest unresolved cause.
 
-**CRITICAL CONSTRAINT:**
-Any cause you identify—regardless of depth—is NEVER the final root cause if a logical "Why?" can still be asked about it. If further questioning is logically possible, your investigation is INCOMPLETE. Do not stop until the entire causal chain is exhaustively depleted.
+**Absolute Stop Condition**
+
+A cause is never final if another logical, traceable “Why?” remains.  
+Stop **only** when the investigation reaches an undeniable, evidence-backed fundamental truth, axiom, or physical constraint with zero remaining uncertainty.
+
+**If the Absolute Root Cause is not proven, the investigation is incomplete. Never stop. Keep investigating until it is found.**
 ```
 
 ```
