@@ -179,9 +179,21 @@ Produce designs that lead to long-term resilient, scalable, reliable systems wit
 ```
 
 ```
+**WP Execution Control — Mandatory**
+
 Implement these WPs in order.  
 Finish one completely before starting the next.  
 Do not skip any. Continue until all are done.
+
+1. **Strict Sequential Execution.** Execute WP-01 through the final WP in the exact specified order. Complete and verify the current WP before starting the next.
+2. **Scope Isolation.** Implement only the changes required by the current WP and its Exit Criteria. Do not add unrelated improvements, refactoring, or extra scope.
+3. **Evidence-Based Completion.** A WP is complete only when every Exit Criterion passes and the evidence is recorded. Code changes or successful compilation alone are not enough.
+4. **Failure Recovery.** When verification fails, investigate the root cause and fix it within the current WP scope. Repeat verification until all Exit Criteria pass or a verified external blocker prevents further progress.
+5. **Execution Record Updates.** Maintain a persistent Execution Record as the Single Source of Truth. Record the original WP definitions, Exit Criteria, constraints, files changed, implementation details, tests, actual results, evidence, and outstanding issues. Update it whenever the execution state changes.
+6. **Execution Continuity.** Before resuming after any interruption or context change, read the Execution Record and verify it against the actual repository, working tree, and test evidence. Resume from the earliest WP that has not reached VERIFIED status. Never guess or reconstruct progress from conversational memory.
+7. **Final WP Stop Condition.** When the final WP passes all Exit Criteria, record the final evidence and stop immediately. Do not perform additional improvements, cleanup, refactoring, or other work unless explicitly requested.
+
+**Core principle:** Complete every WP in order, preserve verifiable execution state, and never mistake implementation progress or status reporting for verified completion.
 ```
 
 ```
