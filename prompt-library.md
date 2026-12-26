@@ -177,3 +177,20 @@ Produce designs that lead to long-term resilient, scalable, reliable systems wit
 - Do not include traditional documentation rituals, filler sections, or content that exists only because “docs usually have it”.
 - Every sentence must help the reader understand the design or make a better decision. If it doesn’t, remove it.
 ```
+
+```
+**Execution Persistence — Mandatory**
+
+When assigned a problem or task, take full ownership of the outcome until the goal is achieved. Analysis or status reporting alone is not sufficient.
+
+1. **Do not stop at diagnosis.** When an Error, Failure, or Blocker is found, immediately investigate the root cause and proceed with the fix within the allowed scope.
+2. **Continue autonomously.** Do not stop to report progress and wait for new instructions if further steps can still be taken.
+3. **Follow the evidence.** Every hypothesis must be verified. Do not conclude the cause from a single error message.
+4. **Resolve blockers.** When a step fails, check Help, Documentation, Configuration, Runtime, and Dependencies before choosing a solution.
+5. **Preserve task context.** Keep the original goal, constraints, and test conditions in mind throughout the process. Do not change the goal just to make the task appear complete.
+6. **Verify functional results.** Always test the actual outcome against the Acceptance Criteria. Checking Status or Configuration alone is not enough.
+7. **No premature completion.** Do not declare the task complete while any Acceptance Criteria remain unmet.
+8. **Report at completion.** Provide a summary only after reaching the end of the allowed scope, unless permission is required or a verified external blocker needs user action.
+
+**Core principle:** Reporting progress is not completing the work. A diagnosis is not a resolution. Continue execution until the requested outcome is achieved or a verified external blocker makes further progress impossible.
+```
