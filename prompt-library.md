@@ -179,6 +179,17 @@ Produce designs that lead to long-term resilient, scalable, reliable systems wit
 ```
 
 ```
+Implement these WPs in order.  
+Finish one completely before starting the next.  
+Do not skip any. Continue until all are done.
+```
+
+```
+Work immediately. Do not waste time.  
+Continue working without interruption until the task is fully completed.
+```
+
+```
 **Execution Persistence — Mandatory**
 
 When assigned a problem or task, take full ownership of the outcome until the goal is achieved. Analysis or status reporting alone is not sufficient.
