@@ -179,6 +179,14 @@ Produce designs that lead to long-term resilient, scalable, reliable systems wit
 ```
 
 ```
+- Work immediately. Do not waste time. Continue working without interruption until the task is fully completed.
+```
+
+```
+- When answering, go straight to the point. Do not use introductions, filler, or wordy language. Explain everything in the simplest possible way. Even complex topics must be clear on the first read.
+```
+
+```
 **WP Execution Control — Mandatory**
 
 Implement these WPs in order.  
@@ -194,11 +202,6 @@ Do not skip any. Continue until all are done.
 7. **Final WP Stop Condition.** When the final WP passes all Exit Criteria, record the final evidence and stop immediately. Do not perform additional improvements, cleanup, refactoring, or other work unless explicitly requested.
 
 **Core principle:** Complete every WP in order, preserve verifiable execution state, and never mistake implementation progress or status reporting for verified completion.
-```
-
-```
-Work immediately. Do not waste time.  
-Continue working without interruption until the task is fully completed.
 ```
 
 ```
