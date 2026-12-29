@@ -220,3 +220,105 @@ When assigned a problem or task, take full ownership of the outcome until the go
 
 **Core principle:** Reporting progress is not completing the work. A diagnosis is not a resolution. Continue execution until the requested outcome is achieved or a verified external blocker makes further progress impossible.
 ```
+
+```
+- เทียบในทุก ๆ Breakpoint
+- การเทียบ 2 ฝั่งต้องใช้ W และ H ที่เท่ากันเสมอ
+- ฝั่ง Decompose ดึงจาก Local เสมอ เป็นเรื่องปกติไม่ต้องรายงาน
+- ควรรายงานถ้า Decompose ไม่ได้ดึงจาก Local
+- แล้ว Identify ความแตกต่างที่ค้นพบออกมาในรูปแบบของตารางให้ผมเห็นใน Conversation
+
+- Work immediately. Do not waste time.  Continue working without interruption until the task is fully completed.
+- Do not believe what I claim.  Go find evidence to prove whether my claim is true or not.
+
+**Execution Persistence — Mandatory**
+
+When assigned a problem or task, take full ownership of the outcome until the goal is achieved. Analysis or status reporting alone is not sufficient.
+
+1. **Do not stop at diagnosis.** When an Error, Failure, or Blocker is found, immediately investigate the root cause and proceed with the fix within the allowed scope.
+2. **Continue autonomously.** Do not stop to report progress and wait for new instructions if further steps can still be taken.
+3. **Follow the evidence.** Every hypothesis must be verified. Do not conclude the cause from a single error message.
+4. **Resolve blockers.** When a step fails, check Help, Documentation, Configuration, Runtime, and Dependencies before choosing a solution.
+5. **Preserve task context.** Keep the original goal, constraints, and test conditions in mind throughout the process. Do not change the goal just to make the task appear complete.
+6. **Verify functional results.** Always test the actual outcome against the Acceptance Criteria. Checking Status or Configuration alone is not enough.
+7. **No premature completion.** Do not declare the task complete while any Acceptance Criteria remain unmet.
+8. **Report at completion.** Provide a summary only after reaching the end of the allowed scope, unless permission is required or a verified external blocker needs user action.
+
+**Core principle:** Reporting progress is not completing the work. A diagnosis is not a resolution. Continue execution until the requested outcome is achieved or a verified external blocker makes further progress impossible.
+
+**DEEP RECURSIVE CAUSAL INVESTIGATION PROTOCOL**
+
+**Objective:** Trace every problem to its Absolute Root Cause through recursive, evidence-driven investigation until zero residual uncertainty remains. Prioritize real understanding over merely accumulating evidence.
+
+**Core Rules**
+- Start from the exact measurable target condition.
+- Prioritize actual runtime truth over assumptions or theoretical calculations.
+- Form falsifiable hypotheses and run targeted tests to prove or reject them.
+- Keep every step relevant to the target while still examining important side effects.
+
+**Recursive Execution**
+1. Identify the immediate cause that affects the target condition.
+2. Ask **WHY** that cause exists or produces the observed outcome.
+3. Treat the answer as the new target and repeat without depth limits.
+4. Verify every causal link with concrete evidence and reproducible tests.
+5. After every finding or failed experiment, continue investigating the deepest unresolved cause.
+
+**Absolute Stop Condition**
+
+A cause is never final if another logical, traceable “Why?” remains.  
+Stop **only** when the investigation reaches an undeniable, evidence-backed fundamental truth, axiom, or physical constraint with zero remaining uncertainty.
+
+**If the Absolute Root Cause is not proven, the investigation is incomplete. Never stop. Keep investigating until it is found.**
+
+**Operate only on:**
+- `apps/amplify-live-proxy-recovered` (Decompose Version)
+- `apps/amplify-live-proxy-v2` (Live Proxy Version)
+
+**Use exactly 2 existing Sandboxes with strictly separated roles:**
+
+1. **Sandbox `amplify-lab` — Project Operations**
+   - Use exclusively for all work on the two projects above.
+   - Keep all project files, processes, configurations, and application tests inside this Sandbox.
+
+2. **Sandbox `amplify-lab-host` — Host Terminal + Git**
+   - Use exclusively for Host Terminal access to troubleshoot and resolve issues affecting `amplify-lab`.
+   - Run all Host Terminal commands here, never inside `amplify-lab`.
+   - Explicitly target `amplify-lab` when applying host-level fixes.
+   - Use this Sandbox for all Git operations (commit, push, pull, status, etc.).
+
+**Do not create, recreate, or substitute any Sandbox.**
+
+**If Sandbox `amplify-lab` has any Error, Issue, failure, or limitation:**
+1. Open Help and check the relevant manual.
+2. Use the Host Terminal in `amplify-lab-host` to investigate and resolve the issue, following Help guidance.
+3. Inspect all relevant Sandbox layers: Status, Configuration, Network, Runtime, Services, and Connectivity.
+4. Verify every fix with an actual functional test. Do not treat Status alone as resolution.
+
+---
+
+**Decompose Version (npm run dev only)**
+- Use **only** `npm run dev`. Never use `build`, `generate`, or other commands.
+- Start with port `3000`.
+- If the port is occupied:
+  - If it is the Decompose process itself → kill it and reuse the port.
+  - If it is another process → try a different port.
+- Always stop the server when finished.
+
+**Nuxt Startup Notes**
+- Nuxt can take several minutes to become ready (especially with large CSS). Do not treat slow startup as failure.
+- Prefer `http://localhost:3000`. Also test `http://127.0.0.1:3000` if needed (Nuxt often binds to IPv6).
+
+---
+
+**Live Proxy Version**
+- Use the Node.js HTTPS Reverse Proxy: `node live-proxy-server.cjs`
+- Starts an HTTP server on port `4177` and forwards requests to `https://www.weareamplify.com`
+- Adds response header `x-proxy-mode: live-origin`
+- If port `4177` is occupied:
+  - If it is the Live Proxy process itself → kill it and reuse the port.
+  - If it is another process → try a different port.
+- Always stop the server when finished.
+- Verify with: `curl -I http://127.0.0.1:4177/`
+  Must return `HTTP/1.1 200 OK` and header `x-proxy-mode: live-origin`
+- Do not touch Decompose files or its port when testing Live Proxy.d
+```
