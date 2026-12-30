@@ -179,7 +179,7 @@ Produce designs that lead to long-term resilient, scalable, reliable systems wit
 ```
 
 ```
-- Work immediately. Do not waste time. Continue working without interruption until the task is fully completed.
+- This is not a statement. This is an order. Work immediately. Do not waste time.  Keep working until the task is fully completed.  Do not stop to tell me the work is not finished.  Report only after the work is done.
 ```
 
 ```
